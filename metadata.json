@@ -1,0 +1,8 @@
+{
+  "name": "Alpha-Copilot Nexus",
+  "description": "Elite-grade autonomous Gemini AI orchestrator for GCP Cloud Run and Secure Liquidity Management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
